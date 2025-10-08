@@ -1,0 +1,22 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "sai"
+        },
+        {
+            "id": 2,
+            "name": "pavan"
+        }
+    ],
+    "teachers": [
+        {
+            "id": 1,
+            "name": "Mr.Kumar"
+        },
+        {
+            "id": 2,
+            "name": "Mr.Rani"
+        }
+    ]
+}
